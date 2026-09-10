@@ -1,0 +1,54 @@
+baseURL = 'https://legna-lil.github.io/'
+title = 'Blog'
+theme = "terminal"
+
+# ========== 分类法 ==========
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# ========== Markdown 渲染 ==========
+[markup.goldmark.renderer]
+  unsafe = true
+
+# ========== 全局参数 ==========
+[params]
+  contentTypeName = "posts"
+  showMenuItems = 2
+  fullWidthTheme = false
+  centerTheme = false
+  themeColor = "yellow"
+
+# ========== 语言配置 ==========
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+
+[languages.zh-cn]
+  title = "Blog"
+  copyright = ""
+  
+  [languages.zh-cn.params]
+    subtitle = "一个简洁的复古 Hugo 主题"
+    keywords = ""
+    menuMore = "显示更多"
+    readMore = "阅读全文"
+    readOtherPosts = "其他文章"
+    
+    # ====== 关键修复：这里改成了单括号（对象），不是双括号（数组） ======
+    [languages.zh-cn.params.logo]
+      logoText = "Blog"
+      logoHomeLink = "/"
+
+  [languages.zh-cn.menu]
+    [[languages.zh-cn.menu.main]]
+      identifier = "about"
+      name = "关于"
+      url = "/about"
+    [[languages.zh-cn.menu.main]]
+      identifier = "posts"
+      name = "文章"
+      url = "/posts/"
+    [[languages.zh-cn.menu.main]]
+      identifier = "tags"
+      name = "标签"
+      url = "/tags/"
