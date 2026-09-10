@@ -1,5 +1,5 @@
 baseURL = 'https://legna-lil.github.io/'
-title = 'Blog'
+title = 'Legna-lil Blog'
 theme = "terminal"
 
 # ========== 分类法 ==========
@@ -24,7 +24,7 @@ languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 
 [languages.zh-cn]
-  title = "Blog"
+  title = "Legna-lil Blog"
   copyright = ""
   
   [languages.zh-cn.params]
@@ -36,7 +36,7 @@ defaultContentLanguage = "zh-cn"
     
     # ====== 关键修复：这里改成了单括号（对象），不是双括号（数组） ======
     [languages.zh-cn.params.logo]
-      logoText = "Blog"
+      logoText = "Legna-lil 的个人博客"
       logoHomeLink = "/"
 
   [languages.zh-cn.menu]
